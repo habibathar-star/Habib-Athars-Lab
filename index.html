@@ -37,7 +37,7 @@ nav.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--deep
 nav.top .wrap{display:flex;align-items:center;gap:20px;height:64px}
 nav.top .brand{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}
 nav.top .brand img{width:42px;height:42px;border-radius:50%;background:#fff;padding:3px;flex:none}
-@media(max-width:1100px){nav.top .brand .full{display:none}}@media(min-width:1101px){nav.top .brand .short{display:none}}
+@media(max-width:1340px){nav.top .brand .full{display:none}}@media(min-width:1341px){nav.top .brand .short{display:none}}
 nav.top .brand b{color:var(--glow)}
 nav.top .links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
 nav.top .links a{text-decoration:none;padding:8px 12px;border-radius:8px;font-size:15px;white-space:nowrap;opacity:.85}
@@ -46,10 +46,10 @@ nav.top .links a:hover{opacity:1;background:#ffffff14}
 nav.top .cta{background:var(--glow);opacity:1!important;font-weight:700}
 </style>
 <nav class="top"><div class="wrap">
-  <a class="brand" href="#home"><img src="assets/logo-pppr-lab.png" alt="Lab logo"><span class="full">Plant Physiology and Photosynthesis Research Lab</span><span class="short">PPP Research Lab</span></a>
-  <div class="links">
-    <a href="#expertise">Expertise</a><a href="#simulations">Simulations</a><a href="#services">Services</a><a href="#research">Research</a><a href="#lab">Lab</a><a href="#about">About</a><a class="cta" href="#contact">Partner with us</a>
-  </div>
+<a class="brand" href="#home"><img src="assets/logo-pppr-lab.png" alt="Lab logo"><span class="full">Plant Physiology and Photosynthesis Research Lab</span><span class="short">PPP Research Lab</span></a>
+<div class="links">
+<a href="#expertise">Expertise</a><a href="#simulations">Simulations</a><a href="#services">Services</a><a href="#grants">Grants</a><a href="#research">Research</a><a href="#lab">Lab</a><a href="#about">About</a><a class="cta" href="#contact">Partner with us</a>
+</div>
 </div></nav>
 
 <style>
@@ -73,29 +73,29 @@ nav.top .cta{background:var(--glow);opacity:1!important;font-weight:700}
 @media(max-width:860px){#home .grid{grid-template-columns:minmax(0,1fr);min-height:0}.stage{max-width:420px;order:-1}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <header id="home">
-  <div class="wrap grid">
-    <div>
-      <div class="who">Prof. Dr. Habib-ur-Rehman Athar · Director, Institute of Botany, BZU Multan</div>
-      <h1>Crops that keep yielding when the climate <em>doesn't cooperate</em>.</h1>
-      <p class="lead">Twenty-five years of research on how wheat, maize, canola and vegetables cope with salt, drought, flooding and heavy metals, now offered to industry as stress-tolerance testing, biostimulant validation, AI-based crop phenotyping and photosynthesis diagnostics.</p>
-      <div class="acts">
-        <a class="btn p" href="#services">Work with the lab</a>
-        <a class="btn s" href="#simulations">Try the simulations</a>
-      </div>
-      <div class="stats">
-        <div><b data-count="10841">0</b><span>citations</span></div>
-        <div><b data-count="52">0</b><span>h-index</span></div>
-        <div><b data-count="116">0</b><span>i10-index</span></div>
-        <div><b data-count="5660">0</b><span>citations since 2021</span></div>
-        <small>Google Scholar, December 2026 · h-index 43 and i10-index 95 since 2021.</small>
-      </div>
-    </div>
-    <div class="stage" aria-label="Animated leaf capturing sunlight">
-      <canvas id="leaf"></canvas>
-      <div class="tagchip">Photosynthesis → resilience → yield</div>
-      <div class="portrait"><img src="assets/profile.jpg" alt="Prof. Dr. Habib-ur-Rehman Athar" onerror="this.remove()"><span class="mono">HA</span></div>
-    </div>
-  </div>
+<div class="wrap grid">
+<div>
+<div class="who">Prof. Dr. Habib-ur-Rehman Athar · Director, Institute of Botany, BZU Multan</div>
+<h1>Crops that keep yielding when the climate <em>doesn't cooperate</em>.</h1>
+<p class="lead">Twenty-five years of research on how wheat, maize, canola and vegetables cope with salt, drought, flooding and heavy metals, now offered to industry as stress-tolerance testing, biostimulant validation, AI-based crop phenotyping and photosynthesis diagnostics.</p>
+<div class="acts">
+<a class="btn p" href="#services">Work with the lab</a>
+<a class="btn s" href="#simulations">Try the simulations</a>
+</div>
+<div class="stats">
+<div><b data-count="10841">0</b><span>citations</span></div>
+<div><b data-count="52">0</b><span>h-index</span></div>
+<div><b data-count="116">0</b><span>i10-index</span></div>
+<div><b data-count="5660">0</b><span>citations since 2021</span></div>
+<small>Google Scholar, December 2026 · h-index 43 and i10-index 95 since 2021.</small>
+</div>
+</div>
+<div class="stage" aria-label="Animated leaf capturing sunlight">
+<canvas id="leaf"></canvas>
+<div class="tagchip">Photosynthesis → resilience → yield</div>
+<div class="portrait"><img src="assets/profile.jpg" alt="Prof. Dr. Habib-ur-Rehman Athar" onerror="this.remove()"><span class="mono">HA</span></div>
+</div>
+</div>
 </header>
 
 <style>
@@ -107,9 +107,9 @@ nav.top .cta{background:var(--glow);opacity:1!important;font-weight:700}
 @media(max-width:760px){.aff .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <div class="aff"><div class="wrap">
-  <a href="https://www.bzu.edu.pk" target="_blank" rel="noopener"><img src="assets/logo-bzu.png" alt="Bahauddin Zakariya University logo"><div><b>Bahauddin Zakariya University</b><span>Multan, Pakistan · est. 1975</span></div></a>
-  <a href="https://bzu.edu.pk/view_department.php?deptID=46" target="_blank" rel="noopener"><img src="assets/logo-iob.png" alt="Institute of Botany logo"><div><b>Institute of Botany</b><span>Bahauddin Zakariya University</span></div></a>
-  <a href="#lab"><img src="assets/logo-pppr-lab.png" alt="Plant Physiology and Photosynthesis Research Lab logo"><div><b>Plant Physiology and Photosynthesis Research Lab</b><span>Group leader: Prof. Dr. Habib-ur-Rehman Athar</span></div></a>
+<a href="https://www.bzu.edu.pk" target="_blank" rel="noopener"><img src="assets/logo-bzu.png" alt="Bahauddin Zakariya University logo"><div><b>Bahauddin Zakariya University</b><span>Multan, Pakistan · est. 1975</span></div></a>
+<a href="https://bzu.edu.pk/view_department.php?deptID=46" target="_blank" rel="noopener"><img src="assets/logo-iob.png" alt="Institute of Botany logo"><div><b>Institute of Botany</b><span>Bahauddin Zakariya University</span></div></a>
+<a href="#lab"><img src="assets/logo-pppr-lab.png" alt="Plant Physiology and Photosynthesis Research Lab logo"><div><b>Plant Physiology and Photosynthesis Research Lab</b><span>Group leader: Prof. Dr. Habib-ur-Rehman Athar</span></div></a>
 </div></div>
 
 <style>
@@ -121,11 +121,11 @@ nav.top .cta{background:var(--glow);opacity:1!important;font-weight:700}
 .card .trend{font-size:13px;font-weight:700;color:var(--glow)}
 </style>
 <section id="expertise">
-  <div class="wrap">
-    <h2 class="reveal">Where my expertise meets agriculture's priorities in 2026</h2>
-    <p class="lead reveal">Agriculture has moved from AI hype to resilience and return on investment. Growers are cautious with money but are still buying biologicals, and they want proof before they adopt. My lab tests and supplies that proof.</p>
-    <div class="cards" id="expCards"></div>
-  </div>
+<div class="wrap">
+<h2 class="reveal">Where my expertise meets agriculture's priorities in 2026</h2>
+<p class="lead reveal">Agriculture has moved from AI hype to resilience and return on investment. Growers are cautious with money but are still buying biologicals, and they want proof before they adopt. My lab tests and supplies that proof.</p>
+<div class="cards" id="expCards"></div>
+</div>
 </section>
 
 <style>
@@ -148,82 +148,82 @@ nav.top .cta{background:var(--glow);opacity:1!important;font-weight:700}
 @media(max-width:860px){.sim{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="simulations">
-  <div class="wrap">
-    <h2 class="reveal">See the science move</h2>
-    <p class="lead reveal">Four interactive models of the processes my lab measures every day. Move the sliders to see how stress and protective treatments change what happens in the plant.</p>
-    <div class="tabs" role="tablist">
-      <button role="tab" aria-selected="true" data-sim="s1">Salt stress in a cell</button>
-      <button role="tab" aria-selected="false" data-sim="s2">OJIP fluorescence</button>
-      <button role="tab" aria-selected="false" data-sim="s3">Light response</button>
-      <button role="tab" aria-selected="false" data-sim="s4">Drone field scan</button>
-    </div>
+<div class="wrap">
+<h2 class="reveal">See the science move</h2>
+<p class="lead reveal">Four interactive models of the processes my lab measures every day. Move the sliders to see how stress and protective treatments change what happens in the plant.</p>
+<div class="tabs" role="tablist">
+<button role="tab" aria-selected="true" data-sim="s1">Salt stress in a cell</button>
+<button role="tab" aria-selected="false" data-sim="s2">OJIP fluorescence</button>
+<button role="tab" aria-selected="false" data-sim="s3">Light response</button>
+<button role="tab" aria-selected="false" data-sim="s4">Drone field scan</button>
+</div>
 
-    <div class="sim on" id="s1">
-      <canvas id="c1" width="800" height="500"></canvas>
-      <div class="ctrl">
-        <h3>Salt enters, protection fights back</h3>
-        <p style="color:#b9cdbf;font-size:15px">Sodium ions (orange) leak into a leaf cell. Oxidative damage (red sparks) builds up unless an osmoprotectant or hormone (green) is supplied.</p>
-        <label for="nacl">NaCl in root zone <output id="naclV">150 mM</output></label>
-        <input type="range" id="nacl" min="0" max="250" value="150" step="10">
-        <label for="trt">Treatment</label>
-        <select id="trt">
-          <option value="0">None (control spray)</option>
-          <option value="0.55">Glycinebetaine foliar spray</option>
-          <option value="0.5">Proline foliar spray</option>
-          <option value="0.42">Salicylic acid</option>
-          <option value="0.38">Ascorbic acid</option>
-          <option value="0.45">24-epibrassinolide</option>
-        </select>
-        <label for="dose">Treatment dose <output id="doseV">60%</output></label>
-        <input type="range" id="dose" min="0" max="100" value="60" step="5">
-        <div class="read"><div><b id="r1a">–</b><span>Fv/Fm (PSII efficiency)</span></div><div><b id="r1b">–</b><span>Relative growth</span></div></div>
-      </div>
-    </div>
+<div class="sim on" id="s1">
+<canvas id="c1" width="800" height="500"></canvas>
+<div class="ctrl">
+<h3>Salt enters, protection fights back</h3>
+<p style="color:#b9cdbf;font-size:15px">Sodium ions (orange) leak into a leaf cell. Oxidative damage (red sparks) builds up unless an osmoprotectant or hormone (green) is supplied.</p>
+<label for="nacl">NaCl in root zone <output id="naclV">150 mM</output></label>
+<input type="range" id="nacl" min="0" max="250" value="150" step="10">
+<label for="trt">Treatment</label>
+<select id="trt">
+<option value="0">None (control spray)</option>
+<option value="0.55">Glycinebetaine foliar spray</option>
+<option value="0.5">Proline foliar spray</option>
+<option value="0.42">Salicylic acid</option>
+<option value="0.38">Ascorbic acid</option>
+<option value="0.45">24-epibrassinolide</option>
+</select>
+<label for="dose">Treatment dose <output id="doseV">60%</output></label>
+<input type="range" id="dose" min="0" max="100" value="60" step="5">
+<div class="read"><div><b id="r1a">–</b><span>Fv/Fm (PSII efficiency)</span></div><div><b id="r1b">–</b><span>Relative growth</span></div></div>
+</div>
+</div>
 
-    <div class="sim" id="s2">
-      <canvas id="c2" width="800" height="500"></canvas>
-      <div class="ctrl">
-        <h3>Read a leaf's stress in one second</h3>
-        <p style="color:#b9cdbf;font-size:15px">A saturating flash on a dark-adapted leaf gives the O-J-I-P rise. Its shape shows where electron transport is blocked, before any symptom can be seen.</p>
-        <label for="ojs">Stress severity <output id="ojsV">40%</output></label>
-        <input type="range" id="ojs" min="0" max="100" value="40">
-        <label for="ojt">Protective treatment effect <output id="ojtV">0%</output></label>
-        <input type="range" id="ojt" min="0" max="100" value="0">
-        <div class="read"><div><b id="r2a">–</b><span>Fv/Fm</span></div><div><b id="r2b">–</b><span>PI<sub>ABS</sub></span></div><div><b id="r2c">–</b><span>V<sub>J</sub> (J-step)</span></div><div><b id="r2d">–</b><span>vs healthy PI</span></div></div>
-      </div>
-    </div>
+<div class="sim" id="s2">
+<canvas id="c2" width="800" height="500"></canvas>
+<div class="ctrl">
+<h3>Read a leaf's stress in one second</h3>
+<p style="color:#b9cdbf;font-size:15px">A saturating flash on a dark-adapted leaf gives the O-J-I-P rise. Its shape shows where electron transport is blocked, before any symptom can be seen.</p>
+<label for="ojs">Stress severity <output id="ojsV">40%</output></label>
+<input type="range" id="ojs" min="0" max="100" value="40">
+<label for="ojt">Protective treatment effect <output id="ojtV">0%</output></label>
+<input type="range" id="ojt" min="0" max="100" value="0">
+<div class="read"><div><b id="r2a">–</b><span>Fv/Fm</span></div><div><b id="r2b">–</b><span>PI<sub>ABS</sub></span></div><div><b id="r2c">–</b><span>V<sub>J</sub> (J-step)</span></div><div><b id="r2d">–</b><span>vs healthy PI</span></div></div>
+</div>
+</div>
 
-    <div class="sim" id="s3">
-      <canvas id="c3" width="800" height="500"></canvas>
-      <div class="ctrl">
-        <h3>How much light can a stressed leaf use?</h3>
-        <p style="color:#b9cdbf;font-size:15px">Net CO₂ assimilation against light intensity, using a non-rectangular hyperbola like the curves we fit to IRGA (LCpro) measurements.</p>
-        <label for="ldr">Drought stress <output id="ldrV">50%</output></label>
-        <input type="range" id="ldr" min="0" max="100" value="50">
-        <label for="lpr">Seed priming / biostimulant <output id="lprV">0%</output></label>
-        <input type="range" id="lpr" min="0" max="100" value="0">
-        <label for="lpar">Field light now <output id="lparV">1200 µmol m⁻² s⁻¹</output></label>
-        <input type="range" id="lpar" min="0" max="2000" value="1200" step="50">
-        <div class="read"><div><b id="r3a">–</b><span>A at this light (µmol m⁻² s⁻¹)</span></div><div><b id="r3b">–</b><span>A<sub>max</sub></span></div></div>
-      </div>
-    </div>
+<div class="sim" id="s3">
+<canvas id="c3" width="800" height="500"></canvas>
+<div class="ctrl">
+<h3>How much light can a stressed leaf use?</h3>
+<p style="color:#b9cdbf;font-size:15px">Net CO₂ assimilation against light intensity, using a non-rectangular hyperbola, the model we fit to light-response measurements.</p>
+<label for="ldr">Drought stress <output id="ldrV">50%</output></label>
+<input type="range" id="ldr" min="0" max="100" value="50">
+<label for="lpr">Seed priming / biostimulant <output id="lprV">0%</output></label>
+<input type="range" id="lpr" min="0" max="100" value="0">
+<label for="lpar">Field light now <output id="lparV">1200 µmol m⁻² s⁻¹</output></label>
+<input type="range" id="lpar" min="0" max="2000" value="1200" step="50">
+<div class="read"><div><b id="r3a">–</b><span>A at this light (µmol m⁻² s⁻¹)</span></div><div><b id="r3b">–</b><span>A<sub>max</sub></span></div></div>
+</div>
+</div>
 
-    <div class="sim" id="s4">
-      <canvas id="c4" width="800" height="500"></canvas>
-      <div class="ctrl">
-        <h3>From drone pixels to a stress map</h3>
-        <p style="color:#b9cdbf;font-size:15px">A multispectral drone flies over a wheat trial. NDVI is computed per plot, and a classifier flags plots that need water or a closer look.</p>
-        <label for="dth">Alert threshold (NDVI) <output id="dthV">0.50</output></label>
-        <input type="range" id="dth" min="0.30" max="0.70" value="0.50" step="0.01">
-        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
-          <button class="btn p" id="fly" type="button">Fly the drone</button>
-          <button class="btn s" id="newf" type="button" style="color:#e8f1ea">New field</button>
-        </div>
-        <div class="read"><div><b id="r4a">–</b><span>Plots flagged</span></div><div><b id="r4b">–</b><span>Mean NDVI</span></div></div>
-      </div>
-    </div>
-    <p class="note">These are teaching models with simplified, illustrative numbers. They are not results from a specific experiment.</p>
-  </div>
+<div class="sim" id="s4">
+<canvas id="c4" width="800" height="500"></canvas>
+<div class="ctrl">
+<h3>From drone pixels to a stress map</h3>
+<p style="color:#b9cdbf;font-size:15px">A multispectral drone flies over a wheat trial. NDVI is computed per plot, and a classifier flags plots that need water or a closer look.</p>
+<label for="dth">Alert threshold (NDVI) <output id="dthV">0.50</output></label>
+<input type="range" id="dth" min="0.30" max="0.70" value="0.50" step="0.01">
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
+<button class="btn p" id="fly" type="button">Fly the drone</button>
+<button class="btn s" id="newf" type="button" style="color:#e8f1ea">New field</button>
+</div>
+<div class="read"><div><b id="r4a">–</b><span>Plots flagged</span></div><div><b id="r4b">–</b><span>Mean NDVI</span></div></div>
+</div>
+</div>
+<p class="note">These are teaching models with simplified, illustrative numbers. They are not results from a specific experiment.</p>
+</div>
 </section>
 
 <style>
@@ -243,22 +243,22 @@ nav.top .cta{background:var(--glow);opacity:1!important;font-weight:700}
 @media(max-width:700px){.steps{grid-template-columns:minmax(0,1fr);gap:16px}.steps .bar{display:none}.steps div{display:flex;gap:14px;align-items:center;text-align:left}.steps b{margin:0;flex:none}}
 </style>
 <section id="services">
-  <div class="wrap">
-    <h2 class="reveal">What the lab offers partners</h2>
-    <p class="lead reveal">For agri-input companies, seed producers, development agencies, NGOs and research teams that need independent, data-backed answers about crop performance under stress.</p>
-    <div class="svc" id="svcCards"></div>
-    <div class="flow reveal">
-      <h3 style="font-size:24px">From lab result to licensed product</h3>
-      <div class="steps" id="steps">
-        <div class="bar"><i></i></div>
-        <div><b>1</b><span>Define the field problem with the partner</span></div>
-        <div><b>2</b><span>Screen formulations or genotypes in controlled stress</span></div>
-        <div><b>3</b><span>Validate with fluorescence, gas exchange and biochemistry</span></div>
-        <div><b>4</b><span>Prove it in field plots with drone and satellite data</span></div>
-        <div><b>5</b><span>Protect the IP and license or co-develop</span></div>
-      </div>
-    </div>
-  </div>
+<div class="wrap">
+<h2 class="reveal">What the lab offers partners</h2>
+<p class="lead reveal">For agri-input companies, seed producers, development agencies, NGOs and research teams that need independent, data-backed answers about crop performance under stress.</p>
+<div class="svc" id="svcCards"></div>
+<div class="flow reveal">
+<h3 style="font-size:24px">From lab result to licensed product</h3>
+<div class="steps" id="steps">
+<div class="bar"><i></i></div>
+<div><b>1</b><span>Define the field problem with the partner</span></div>
+<div><b>2</b><span>Screen formulations or genotypes in controlled stress</span></div>
+<div><b>3</b><span>Validate with fluorescence, water relations, ions and biochemistry</span></div>
+<div><b>4</b><span>Prove it in field plots with drone and satellite data</span></div>
+<div><b>5</b><span>Protect the IP and license or co-develop</span></div>
+</div>
+</div>
+</div>
 </section>
 
 <style>
@@ -273,11 +273,61 @@ nav.top .cta{background:var(--glow);opacity:1!important;font-weight:700}
 .on .cbar i{width:var(--w)}
 @media(max-width:860px){.pubs{grid-template-columns:minmax(0,1fr)}}
 </style>
+<style>
+#grants{background:var(--deep);color:#e8f1ea}
+#grants .lead{color:#b9cdbf}
+.track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:34px}
+.track div{background:#11291c;border:1px solid #244233;border-radius:16px;padding:20px}
+.track b{display:block;font-size:clamp(28px,3.4vw,40px);line-height:1;color:#fff}
+.track span{font-size:14px;color:#a9bdaf}
+.gl{margin-top:40px;display:grid;gap:12px}
+.gr{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:18px;align-items:center;background:#11291c;border:1px solid #244233;border-radius:14px;padding:16px 20px}
+.gr .yr{font-weight:800;color:var(--sun);font-size:15px}
+.gr b{display:block;font-size:16px;line-height:1.35}
+.gr span{font-size:14px;color:#a9bdaf}
+.gr .amt{text-align:right;font-weight:800;white-space:nowrap}
+.gr .amt small{display:block;font-weight:700;font-size:12.5px;color:#a9bdaf}
+.tag{display:inline-block;font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;margin-left:6px;vertical-align:2px}
+.tag.on{background:var(--glow);color:#fff}.tag.done{background:#2c4b3a;color:#cfe3d4}.tag.rev{background:var(--sun);color:#10241a}
+.fbar{height:8px;background:#244233;border-radius:8px;margin-top:8px;overflow:hidden}
+.fbar i{display:block;height:100%;width:0;background:var(--leaf);transition:width 1.6s ease}
+.gl.on .fbar i{width:var(--w)}
+.rec{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:40px}
+.rec div{border-top:3px solid var(--leaf);padding-top:12px}
+.rec b{display:block}.rec span{font-size:14.5px;color:#a9bdaf}
+@media(max-width:760px){.track{grid-template-columns:repeat(2,minmax(0,1fr))}.gr{grid-template-columns:minmax(0,1fr)}.gr .amt{text-align:left}}
+</style>
+<section id="grants">
+<div class="wrap">
+<h2 class="reveal">Grants won and projects run</h2>
+<p class="lead reveal">Competitive funding from the Higher Education Commission (HEC), Bahauddin Zakariya University and its research office (ORIC) has paid for the lab's instruments, its students and its field trials since 2002.</p>
+<div class="track reveal">
+<div><b data-count="13.7" data-dec>0</b><span>million PKR in competitive grants</span></div>
+<div><b data-count="8">0</b><span>funded projects, 6 as Principal Investigator</span></div>
+<div><b data-count="3">0</b><span>patents granted by IPO Pakistan</span></div>
+<div><b data-count="13">0</b><span>PhD scholars supervised, 10 graduated</span></div>
+</div>
+<div class="gl reveal" id="glist"></div>
+<h3 style="margin-top:44px;font-size:22px">Proposals under review (2026)</h3>
+<div class="gl" id="grev" style="margin-top:14px"></div>
+<h3 style="margin-top:44px;font-size:22px">Recognition and service</h3>
+<div class="rec reveal">
+<div><b>Research Productivity Award, Category A</b><span>Pakistan Council for Science and Technology (for 2011)</span></div>
+<div><b>Editor-in-Chief, Journal of Research (Science)</b><span>Bahauddin Zakariya University, 2024 to present</span></div>
+<div><b>Editor-in-Chief, Int. J. Applied and Experimental Biology</b><span>2022 to 2026</span></div>
+<div><b>Secretary, INCPS 2024</b><span>9th International and 18th National Conference of Plant Scientists, BZU, 701 participants</span></div>
+<div><b>Member, International Society of Photosynthesis Research</b><span>Since 2012</span></div>
+<div><b>Life Member, Botanical Society of Pakistan</b><span>Since 2005</span></div>
+</div>
+<p class="note" style="color:#86a08e;margin-top:22px">Source: BZU faculty profile, December 2026.</p>
+</div>
+</section>
+
 <section id="research">
-  <div class="wrap">
-    <h2 class="reveal">Research that others build on</h2>
-    <p class="lead reveal">Highly cited work on salt and drought tolerance, osmoprotectants and plant hormones, and newer work on deep learning, genome editing for photosynthesis, and biochar.</p>
-    <style>
+<div class="wrap">
+<h2 class="reveal">Research that others build on</h2>
+<p class="lead reveal">Highly cited work on salt and drought tolerance, osmoprotectants and plant hormones, and newer work on deep learning, genome editing for photosynthesis, and biochar.</p>
+<style>
 .cy{margin-top:36px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
 .cy .bars{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px;align-items:end;height:200px;margin-top:16px}
 .cy .bars div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-size:13px;color:var(--mute)}
@@ -287,44 +337,52 @@ nav.top .cta{background:var(--glow);opacity:1!important;font-weight:700}
 .cy .sum{display:flex;flex-wrap:wrap;gap:28px;margin-top:6px}
 .cy .sum b{font-size:28px;display:block;line-height:1.1}.cy .sum span{font-size:13px;color:var(--mute)}
 </style>
-    <div class="cy reveal">
-      <h3>Citations per year on Google Scholar</h3>
-      <div class="sum"><div><b>10,841</b><span>total citations</span></div><div><b>52</b><span>h-index</span></div><div><b>116</b><span>i10-index</span></div><div><b>5,660</b><span>citations since 2021</span></div></div>
-      <div class="bars" id="cyBars"></div>
-      <p class="note" style="color:var(--mute)">Yearly bars are approximate, read from the Google Scholar profile chart in December 2026; 2026 is a partial year.</p>
-    </div>
-    <div class="pubs">
-      <div class="reveal" id="pubTop"><h3>Most cited</h3><p class="note" style="color:var(--mute);margin:0">Per-paper counts from OpenAlex; Google Scholar counts are higher (1,011 for the first paper).</p></div>
-      <div class="reveal" id="pubNew"><h3>Recent directions (2025–2026)</h3></div>
-    </div>
-    <p style="margin-top:28px"><a class="btn s" href="https://scholar.google.com/citations?user=hH98HAoAAAAJ&hl=en" target="_blank" rel="noopener">Full list on Google Scholar</a> <a class="btn s" href="https://orcid.org/0000-0002-8733-3865" target="_blank" rel="noopener">ORCID</a></p>
-  </div>
+<div class="cy reveal">
+<h3>Citations per year on Google Scholar</h3>
+<div class="sum"><div><b>10,841</b><span>total citations</span></div><div><b>52</b><span>h-index</span></div><div><b>116</b><span>i10-index</span></div><div><b>5,660</b><span>citations since 2021</span></div></div>
+<div class="bars" id="cyBars"></div>
+<p class="note" style="color:var(--mute)">Yearly bars are approximate, read from the Google Scholar profile chart in December 2026; 2026 is a partial year.</p>
+</div>
+<div class="pubs">
+<div class="reveal" id="pubTop"><h3>Most cited</h3><p class="note" style="color:var(--mute);margin:0">Per-paper counts from OpenAlex; Google Scholar counts are higher (1,011 for the first paper).</p></div>
+<div class="reveal" id="pubNew"><h3>Recent directions (2025–2026)</h3></div>
+</div>
+<style>.prof{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}.prof a{display:flex;flex-direction:column;justify-content:center;min-height:56px;padding:8px 18px;border:1px solid var(--line);background:var(--card);border-radius:14px;text-decoration:none;font-weight:700}.prof a:hover{border-color:var(--glow)}.prof small{font-weight:500;font-size:12.5px;color:var(--mute)}</style>
+<h3 style="margin-top:40px">Find my work</h3>
+<div class="prof" id="prof"></div>
+</div>
 </section>
 
 <style>
 #lab{background:var(--band)}
-.labg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start;margin-top:36px}
-.inst{display:grid;gap:10px}
-.inst div{display:flex;justify-content:space-between;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
-.inst b{font-size:15.5px}.inst span{font-size:14px;color:var(--mute);text-align:right}
+.labtop{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center;margin-bottom:8px}
+.labtop img{width:110px;height:110px;background:#fff;border-radius:50%;padding:8px}
+.eqg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:18px;margin-top:36px}
+.eqc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.eqc h3{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.eqc h3 small{font-size:13px;font-weight:700;color:var(--glow);white-space:nowrap}
+.eqi{padding:12px 0;border-top:1px solid var(--line)}
+.eqi b{display:block;font-size:15.5px}.eqi i{font-style:normal;font-size:13.5px;color:var(--leaf);font-weight:700}
+.eqi p{margin:4px 0 0;font-size:14.5px;color:var(--mute)}
+.assay{margin-top:40px}
 .pillars{display:flex;flex-wrap:wrap;gap:8px}
 .pillars span{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;font-size:14.5px}
-@media(max-width:860px){.labg{grid-template-columns:minmax(0,1fr)}}
+.lab2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-top:40px}
+@media(max-width:860px){.lab2{grid-template-columns:minmax(0,1fr)}.labtop{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="lab">
-  <div class="wrap">
-    <h2 class="reveal">Plant Physiology and Photosynthesis Research Lab</h2>
-    <p class="lead reveal">Institute of Botany, Bahauddin Zakariya University, Multan, in the heart of Pakistan's cotton, wheat and mango belt. We combine field-grade instruments with a computational pipeline.</p>
-    <div class="labg">
-      <div class="reveal"><img src="assets/logo-pppr-lab.png" alt="" style="width:120px;height:auto;background:#fff;border-radius:50%;padding:8px;margin-bottom:18px"><h3>Instruments</h3><div class="inst" id="inst"></div></div>
-      <div class="reveal">
-        <h3>Digital and computational capability</h3>
-        <div class="pillars" id="pillars"></div>
-        <h3 style="margin-top:28px">Crops we work on</h3>
-        <div class="pillars"><span>Wheat</span><span>Maize</span><span>Canola</span><span>Sunflower</span><span>Barley</span><span>Mung bean</span><span>Vegetables</span><span>Mango and citrus orchards</span></div>
-      </div>
-    </div>
-  </div>
+<div class="wrap">
+<div class="labtop reveal"><img src="assets/logo-pppr-lab.png" alt="Plant Physiology and Photosynthesis Research Lab logo"><div><h2 style="margin:0 0 .3em">Plant Physiology and Photosynthesis Research Lab</h2><p class="lead" style="margin:0">Institute of Botany, Bahauddin Zakariya University, Multan, in the heart of Pakistan's cotton, wheat and mango belt. Twenty instruments cover the plant from its water status and ions to its photosystems, enzymes and proteins.</p></div></div>
+<div class="eqg" id="eqg"></div>
+<div class="assay reveal">
+<h3>Analyses we run for students and partners</h3>
+<div class="pillars" id="assays"></div>
+</div>
+<div class="lab2">
+<div class="reveal"><h3>Digital and computational capability</h3><div class="pillars" id="pillars"></div></div>
+<div class="reveal"><h3>Crops we work on</h3><div class="pillars"><span>Wheat</span><span>Maize</span><span>Canola</span><span>Sunflower</span><span>Cotton</span><span>Barley</span><span>Mung bean</span><span>Vegetables</span><span>Mango and citrus orchards</span></div></div>
+</div>
+</div>
 </section>
 
 <style>
@@ -337,31 +395,32 @@ nav.top .cta{background:var(--glow);opacity:1!important;font-weight:700}
 @media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="about">
-  <div class="wrap">
-    <h2 class="reveal">About</h2>
-    <div class="about">
-      <div class="reveal">
-        <p class="lead" style="color:var(--ink)">I am a plant physiologist who studies how crops keep photosynthesis running under salt, drought, flooding and heavy-metal stress, and how to help them with screening, breeding and treatments such as glycinebetaine, proline, salicylic acid, brassinosteroids, ascorbic acid, biochar and nanoparticles.</p>
-        <p style="color:var(--mute)">I trained in Pakistan and the UK, spent a sabbatical in China, and have supervised PhD scholars who now teach and do research at universities across Punjab. Today my group adds AI phenotyping, remote sensing and molecular modelling to classic physiology, so that results are faster to obtain and easier to scale.</p>
-        <h3 style="margin-top:24px">Roles</h3>
-        <ul class="roles">
-          <li>Professor and Director, Institute of Botany, BZU Multan</li>
-          <li>Group leader, Plant Physiology and Photosynthesis Research Lab</li>
-          <li>Editor, <em>Journal of Research (Science)</em> and <em>International Journal of Applied and Experimental Biology</em></li>
-          <li>Visiting Scholar, College of Life Sciences, Northwest A&amp;F University, China</li>
-        </ul>
-      </div>
-      <div class="tl reveal">
-        <div><b>MSc Botany</b><span>Bahauddin Zakariya University, Multan</span></div>
-        <div><b>Faculty, Department of Botany, BZU</b><span>Since April 2001</span></div>
-        <div><b>PhD Botany</b><span>University of Agriculture, Faisalabad</span></div>
-        <div><b>Postdoc: photosynthesis for crop improvement</b><span>University of Manchester, UK (2012)</span></div>
-        <div><b>Professor of Botany</b><span>BZU, appointed 2015</span></div>
-        <div><b>Sabbatical</b><span>Northwest A&amp;F University, Yangling, China</span></div>
-        <div><b>Director, Institute of Botany</b><span>BZU, from July 2025</span></div>
-      </div>
-    </div>
-  </div>
+<div class="wrap">
+<h2 class="reveal">About</h2>
+<div class="about">
+<div class="reveal">
+<p class="lead" style="color:var(--ink)">I am a plant physiologist who studies how crops keep photosynthesis running under salt, drought, flooding and heavy-metal stress, and how to help them with screening, breeding and treatments such as glycinebetaine, proline, salicylic acid, brassinosteroids, ascorbic acid, biochar and nanoparticles.</p>
+<p style="color:var(--mute)">I trained in Pakistan and the UK, spent a sabbatical in China, and have supervised 13 PhD scholars (10 graduated), several of whom now teach and do research at universities across Punjab. Today my group adds AI phenotyping, remote sensing and molecular modelling to classic physiology, so that results are faster to obtain and easier to scale.</p>
+<h3 style="margin-top:24px">Roles</h3>
+<ul class="roles">
+<li>Professor and Director, Institute of Botany, BZU Multan</li>
+<li>Group leader, Plant Physiology and Photosynthesis Research Lab</li>
+<li>Editor-in-Chief, <em>Journal of Research (Science)</em>, BZU</li>
+<li>Editor-in-Chief, <em>International Journal of Applied and Experimental Biology</em> (2022–2026)</li>
+<li>Visiting Scholar, College of Life Sciences, Northwest A&amp;F University, China</li>
+</ul>
+</div>
+<div class="tl reveal">
+<div><b>MSc Botany</b><span>Bahauddin Zakariya University, Multan</span></div>
+<div><b>Faculty, Department of Botany, BZU</b><span>Since April 2001</span></div>
+<div><b>PhD Botany</b><span>University of Agriculture, Faisalabad</span></div>
+<div><b>Postdoc: photosynthesis for crop improvement</b><span>University of Manchester, UK (2012)</span></div>
+<div><b>Professor of Botany</b><span>BZU, appointed 2015</span></div>
+<div><b>Sabbatical</b><span>Northwest A&amp;F University, Yangling, China</span></div>
+<div><b>Director, Institute of Botany</b><span>BZU, from July 2025</span></div>
+</div>
+</div>
+</div>
 </section>
 
 <style>
@@ -381,26 +440,26 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
 footer .logos{display:flex;gap:10px}footer .logos img{width:48px;height:48px;object-fit:contain;background:#fff;border-radius:50%;padding:4px}
 </style>
 <section id="contact">
-  <div class="wrap">
-    <h2 class="reveal">Let's test your idea under real stress</h2>
-    <p class="lead reveal">Contract trials, joint grant proposals, licensing, student internships or training workshops: tell me what you need.</p>
-    <div class="cg">
-      <div class="cinfo reveal">
-        <div><span>Email</span><a href="mailto:habibathar@bzu.edu.pk">habibathar@bzu.edu.pk</a> · <a href="mailto:habibathar@gmail.com">habibathar@gmail.com</a></div>
-        <div><span>Institute office</span>botany@bzu.edu.pk · +92-61-9210071 Ext. 2525</div>
-        <div><span>Address</span>Institute of Botany, Bahauddin Zakariya University, Bosan Road, Multan, Punjab, Pakistan</div>
-        <div><span>Profiles</span><a href="https://profiles.bzu.edu.pk/habiburrehmanathar" target="_blank" rel="noopener">BZU profile</a> · <a href="https://scholar.google.com/citations?user=hH98HAoAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a> · <a href="https://orcid.org/0000-0002-8733-3865" target="_blank" rel="noopener">ORCID 0000-0002-8733-3865</a></div>
-      </div>
-      <form id="cform" class="reveal">
-        <label for="fname">Your name and organisation</label><input id="fname" required>
-        <label for="ftopic">I'm interested in</label>
-        <select id="ftopic"><option>Biostimulant or formulation testing</option><option>Stress-tolerance screening of varieties</option><option>Drone / satellite crop-stress analytics</option><option>In silico screening of agri-actives</option><option>Joint grant proposal</option><option>Licensing a technology</option><option>Training or workshop</option></select>
-        <label for="fmsgtxt">Message</label><textarea id="fmsgtxt" required></textarea>
-        <button class="btn p" type="submit" style="margin-top:16px">Prepare email</button>
-        <div id="fmsg" aria-live="polite"></div>
-      </form>
-    </div>
-  </div>
+<div class="wrap">
+<h2 class="reveal">Let's test your idea under real stress</h2>
+<p class="lead reveal">Contract trials, joint grant proposals, licensing, student internships or training workshops: tell me what you need.</p>
+<div class="cg">
+<div class="cinfo reveal">
+<div><span>Email</span><a href="mailto:habibathar@bzu.edu.pk">habibathar@bzu.edu.pk</a> · <a href="mailto:habibathar@gmail.com">habibathar@gmail.com</a></div>
+<div><span>Institute office</span>botany@bzu.edu.pk · +92-61-9210071 Ext. 2525</div>
+<div><span>Address</span>Institute of Botany, Bahauddin Zakariya University, Bosan Road, Multan, Punjab, Pakistan</div>
+<div><span>Profiles</span><a href="https://profiles.bzu.edu.pk/habiburrehmanathar" target="_blank" rel="noopener">BZU profile</a> · <a href="https://scholar.google.com.pk/citations?user=hH98HAoAAAAJ" target="_blank" rel="noopener">Google Scholar</a> · <a href="https://orcid.org/0000-0002-8733-3865" target="_blank" rel="noopener">ORCID</a> · <a href="http://www.scopus.com/inward/authorDetails.url?authorID=35616361600&amp;partnerID=MN8TOARS" target="_blank" rel="noopener">Scopus</a> · <a href="https://www.webofscience.com/wos/author/record/1283571" target="_blank" rel="noopener">Web of Science</a> · <a href="https://publons.com/researcher/1329391/hr-athar/" target="_blank" rel="noopener">Publons</a> · <a href="https://www.facebook.com/habib.athar" target="_blank" rel="noopener">Facebook</a></div>
+</div>
+<form id="cform" class="reveal">
+<label for="fname">Your name and organisation</label><input id="fname" required>
+<label for="ftopic">I'm interested in</label>
+<select id="ftopic"><option>Biostimulant or formulation testing</option><option>Stress-tolerance screening of varieties</option><option>Drone / satellite crop-stress analytics</option><option>In silico screening of agri-actives</option><option>Joint grant proposal</option><option>Licensing a technology</option><option>Training or workshop</option></select>
+<label for="fmsgtxt">Message</label><textarea id="fmsgtxt" required></textarea>
+<button class="btn p" type="submit" style="margin-top:16px">Prepare email</button>
+<div id="fmsg" aria-live="polite"></div>
+</form>
+</div>
+</div>
 </section>
 <footer><div class="wrap"><div class="logos"><img src="assets/logo-bzu.png" alt="BZU"><img src="assets/logo-iob.png" alt="Institute of Botany"><img src="assets/logo-pppr-lab.png" alt="Lab"></div><span>© <span id="yr"></span> Prof. Dr. Habib-ur-Rehman Athar · Institute of Botany, BZU Multan · Plant Physiology and Photosynthesis Research Lab</span><a href="#home">Back to top ↑</a></div></footer>
 
@@ -425,7 +484,7 @@ const exp=[
 {i:'bio',t:'Biostimulants and osmoprotectants',d:'Foliar sprays and seed priming with glycinebetaine, proline, salicylic acid, brassinosteroids, ascorbic acid and plant extracts, tested for dose, timing and crop stage.',tr:'Trend: biologicals are a growth market'},
 {i:'nano',t:'Nano-biochar and nanoformulations',d:'Biochar, nano-biochar and nanoparticle treatments that improve water use, nutrient uptake and photosynthesis under drought and metal stress.',tr:'Trend: circular, low-input inputs'},
 {i:'ai',t:'AI phenotyping and remote sensing',d:'Deep-learning seed and plant counting (YOLO), multispectral drone indices and Sentinel-2 time series that turn crop stress into maps and early warnings.',tr:'Trend: AI moving from pilots to ROI'},
-{i:'ps',t:'Photosynthesis diagnostics',d:'Chlorophyll fluorescence (OJIP, PAM), P700 and gas exchange to detect stress days before symptoms appear and to show that a product actually works.',tr:'Trend: proof before adoption'},
+{i:'ps',t:'Photosynthesis diagnostics',d:'Chlorophyll fluorescence (OJIP, PAM), P700, ATP synthase activity and oxygen evolution to detect stress days before symptoms appear and to show that a product actually works.',tr:'Trend: proof before adoption'},
 {i:'mol',t:'In silico screening and omics',d:'Molecular docking, molecular dynamics and RNA-seq pipelines to find stress genes and screen candidate agri-actives before they are synthesised or sprayed.',tr:'Trend: digital R&D cuts cost'},
 {i:'carbon',t:'Carbon and orchard sustainability',d:'Carbon stocks of mango orchards and soil amendments that store carbon, linking farm practice to climate finance.',tr:'Trend: carbon farming revenue'}
 ];
@@ -433,11 +492,11 @@ $('expCards').innerHTML=exp.map(e=>`<div class="card reveal">${ico[e.i]}<h3>${e.
 
 const svc=[
 {t:'Biostimulant efficacy trials',k:'For agri-input companies',l:['Pot and field trials under controlled salt or drought','Dose–response and timing for foliar or seed use','Report with physiology, biochemistry and yield data']},
-{t:'Stress-tolerance screening',k:'For seed companies and breeders',l:['Rank lines for salt, drought, heat or waterlogging','Fluorescence and gas-exchange selection criteria','Heritability, path analysis and selection index']},
+{t:'Stress-tolerance screening',k:'For seed companies and breeders',l:['Rank lines for salt, drought, heat or waterlogging','Fluorescence, water-relations and ion selection criteria','Heritability, path analysis and selection index']},
 {t:'Crop-stress analytics',k:'For farms, NGOs and agencies',l:['Drone NDVI/NDRE plot maps and stress hotspots','Satellite and climate time series for a season','Models that predict water status or yield']},
 {t:'In silico agri-actives screening',k:'For formulation R&D',l:['Docking and dynamics of compounds on stress targets','Nanomaterial–biomolecule interaction models','A shortlist ranked before wet-lab testing']},
 {t:'IP and co-development',k:'For investors and industry',l:['Formulations, protocols and software from published work','Patent drafting support and licensing','Joint proposals to HEC, PSF, APN and international funders']},
-{t:'Training and workshops',k:'For universities and companies',l:['Chlorophyll fluorescence and IRGA hands-on courses','AI and agentic tools for research and office work','Remote sensing and RNA-seq starter kits for students']}
+{t:'Training and workshops',k:'For universities and companies',l:['Hands-on courses: fluorescence, porometry, water relations','AI and agentic tools for research and office work','Remote sensing and RNA-seq starter kits for students']}
 ];
 $('svcCards').innerHTML=svc.map(s=>`<div class="card reveal"><h3>${s.t}</h3><p class="trend" style="margin-bottom:10px">${s.k}</p><ul>${s.l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
 
@@ -462,14 +521,50 @@ const cy=[[2019,590],[2020,640],[2021,800],[2022,880],[2023,930],[2024,1050],[20
 $('cyBars').innerHTML=cy.map(c=>`<div><em>~${c[1]}</em><i style="--h:${(c[1]/1100*85).toFixed(0)}%"></i>${c[0]}</div>`).join('');
 $('pubNew').innerHTML+=recent.map(p=>`<a class="pub" href="https://doi.org/${p[2]}" target="_blank" rel="noopener"><strong>${p[0]}</strong><span>${p[1]}</span></a>`).join('');
 
-const inst=[['IRGA LCA3 and LCpro','ADC, UK · gas exchange'],['DUAL-PAM-100','Walz · PSII and PSI'],['Handy PEA','Hansatech, UK · OJIP'],['FluorPen FP-100','PSI, Czechia · field fluorescence'],['MultispeQ v1 and v2','PhotosynQ · field phenotyping']];
-$('inst').innerHTML=inst.map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('');
+const eq=[
+{g:'Photosynthesis and chlorophyll fluorescence',it:[
+['DUAL-PAM-100','Walz, Germany','OJIP, QA reduction, PSII and PSI efficiencies, induction and relaxation kinetics, light-response curves.'],
+['MultispeQ v2.0','PhotosynQ, USA','Field PAM fluorometry for PSII and PSI efficiencies, and ATP synthase (H⁺-ATPase) activity from DIRK analysis. Developed by Prof. David Kramer.'],
+['FluorPen FP-100','Photon Systems Instruments, Czech Republic','Quantum yield of PSII, OJIP analysis, rapid light curves and NPQ quenching protocols.'],
+['Pocket PEA','Hansatech, UK','Handheld OJIP (JIP-test) analysis with leaf clips.'],
+['Oxyview-1 oxygen electrode','Hansatech, UK','Clark-type electrode for oxygen-evolving complex activity.']]},
+{g:'Plant water relations',it:[
+['Porometer','Delta-T Devices, UK','Stomatal conductance in the field.'],
+['Scholander pressure chamber','','Leaf and shoot water potential.'],
+['Vapour pressure osmometer 5500','Wescor, USA','Leaf osmotic potential.']]},
+{g:'Ions, nutrients and biochemistry',it:[
+['Flame photometer PFP7','Jenway, UK','Na⁺, K⁺ and Ca²⁺ in plant tissue and soil.'],
+['Kjeldahl apparatus','','Nitrogen in plant tissue and soil.'],
+['Double-beam spectrophotometer','','Phosphorus, pigments, osmolytes, oxidative-stress markers and enzyme activities (full list below).'],
+['Vertical and horizontal electrophoresis','','SDS-PAGE of proteins and separation of DNA samples.']]},
+{g:'General laboratory',it:[
+['Digital balances','',''],['Centrifuges','','For 2.5, 10 and 15 mL tubes.'],['Drying ovens','','Plant sample drying.'],['Digital water baths','',''],['Vortex mixers','',''],['Water distillation units','',''],['Auto-pipettes','',''],['Glassware and plasticware','','For routine use.']]}];
+$('eqg').innerHTML=eq.map(c=>`<div class="eqc reveal"><h3>${c.g}<small>${c.it.length} items</small></h3>${c.it.map(i=>`<div class="eqi"><b>${i[0]}</b>${i[1]?`<i>${i[1]}</i>`:''}${i[2]?`<p>${i[2]}</p>`:''}</div>`).join('')}</div>`).join('');
+$('assays').innerHTML=['Chlorophyll a, b, a/b ratio and carotenoids','Proline','Glycinebetaine','Total free amino acids','Total soluble proteins','Soluble sugars and starch','MDA (membrane damage)','H₂O₂ (ROS)','SOD, POD and CAT activity','Glutathione (GSH)','Nitrate reductase','Rubisco activity','Ascorbic acid','Total phenolics','Phosphorus, nitrogen, Na⁺, K⁺, Ca²⁺','Water and osmotic potential','Stomatal conductance','OJIP / JIP-test','PSI and PSII efficiency','NPQ and light curves','ATP synthase activity (DIRK)','Oxygen evolution','SDS-PAGE'].map(x=>`<span>${x}</span>`).join('');
+const grants=[
+{y:'2023–2026',t:'Dissecting the role of proline in mediating salt tolerance in wheat via photosynthesis, ion homeostasis and redox signalling',f:'HEC NRPU',r:'Principal Investigator',a:4874100,st:'on'},
+{y:'2023',t:'Exploring the role of photosynthetic efficiency in salt tolerance of wheat',f:'ORIC, BZU Multan',r:'Principal Investigator',a:350000,st:'done'},
+{y:'2015–2019',t:'Genotypic variation in photosynthetic capacity in relation to salt tolerance in canola (Brassica napus)',f:'HEC NRPU',r:'Principal Investigator',a:7745574,st:'done'},
+{y:'2014',t:'Influence of wastewater effluents on growth and nutrient uptake in sunflower',f:'HEC',r:'Co-PI',a:150000,st:'done'},
+{y:'2010',t:'Mitigating drought stress through exogenous osmoprotectants in cotton in an arid environment',f:'HEC',r:'Co-PI',a:150000,st:'done'},
+{y:'2008',t:'Inducing flooding tolerance in maize by foliar application of KNO₃',f:'BZU Multan',r:'Principal Investigator',a:150000,st:'done'},
+{y:'2007',t:'Alleviating salt stress effects on canola using glycinebetaine and proline',f:'BZU Multan',r:'Principal Investigator',a:150000,st:'done'},
+{y:'2002',t:'Inducing salt tolerance in maize by pre-sowing seed treatments with inorganic salts',f:'BZU Multan',r:'Principal Investigator',a:150000,st:'done'}];
+const stl={on:'Ongoing',done:'Completed',rev:'Under review'};
+const gmax=7745574;
+$('glist').innerHTML=grants.map(g=>`<div class="gr"><div class="yr">${g.y}</div><div><b>${g.t}<span class="tag ${g.st}">${stl[g.st]}</span></b><span>${g.f} · ${g.r}</span><div class="fbar"><i style="--w:${Math.max(4,g.a/gmax*100).toFixed(0)}%"></i></div></div><div class="amt">PKR ${(g.a/1e6).toFixed(2)}M<small>grant</small></div></div>`).join('');
+const rev=[
+{y:'Nov 2026',t:'Ecophysiological and AI-driven remote sensing for quantifying carbon sequestration and monetising carbon credits for smallholder mango growers',f:'Pakistan Science Foundation',r:'Principal Investigator'},
+{y:'Nov 2026',t:'Codesigning climate-resilient wheat and rice production in South Asia: field-portable chlorophyll fluorescence diagnostics and biostimulant interventions',f:'APN CRRP 2026, with Bangladesh and Sri Lanka partners',r:'Lead PI'}];
+$('grev').innerHTML=rev.map(g=>`<div class="gr"><div class="yr">${g.y}</div><div><b>${g.t}<span class="tag rev">Under review</span></b><span>${g.f} · ${g.r}</span></div><div></div></div>`).join('');
+const prof=[['Google Scholar','10,841 citations · h-index 52','https://scholar.google.com.pk/citations?user=hH98HAoAAAAJ'],['ORCID','0000-0002-8733-3865','https://orcid.org/0000-0002-8733-3865'],['Scopus','Author ID 35616361600','http://www.scopus.com/inward/authorDetails.url?authorID=35616361600&partnerID=MN8TOARS'],['Web of Science','Researcher profile','https://www.webofscience.com/wos/author/record/1283571'],['Publons','HR Athar','https://publons.com/researcher/1329391/hr-athar/'],['BZU profile','Faculty portfolio','https://profiles.bzu.edu.pk/habiburrehmanathar'],['Facebook','habib.athar','https://www.facebook.com/habib.athar']];
+$('prof').innerHTML=prof.map(p=>`<a href="${p[2].replace(/&/g,'&amp;')}" target="_blank" rel="noopener">${p[0]}<small>${p[1]}</small></a>`).join('');
 $('pillars').innerHTML=['AgriStressMetrics remote sensing pipeline','Google Earth Engine','UAV multispectral indices','YOLO deep learning','RNA-seq to hub genes','Molecular docking','GROMACS molecular dynamics','Statistics: ANOVA, PCA, path analysis'].map(x=>`<span>${x}</span>`).join('');
 
 /* ---------- reveal + counters ---------- */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});
 document.querySelectorAll('.reveal,#steps').forEach(el=>io.observe(el));
-const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,n=+el.dataset.count,plus=el.hasAttribute('data-plus');const t0=performance.now(),d=RM?0:1600;const step=t=>{const k=d?Math.min(1,(t-t0)/d):1;el.textContent=Math.round(n*(1-(1-k)**3)).toLocaleString()+(plus&&k===1?'+':'');if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step);cio.unobserve(el)}),{threshold:.5});
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,n=+el.dataset.count,plus=el.hasAttribute('data-plus');const t0=performance.now(),d=RM?0:1600;const step=t=>{const k=d?Math.min(1,(t-t0)/d):1;const v=n*(1-(1-k)**3);el.textContent=(el.hasAttribute('data-dec')?v.toFixed(1):Math.round(v).toLocaleString())+(plus&&k===1?'+':'');if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step);cio.unobserve(el)}),{threshold:.5});
 document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
 
 /* ---------- canvas helper ---------- */
@@ -479,85 +574,85 @@ function fit(c){const r=c.getBoundingClientRect(),dpr=Math.min(2,devicePixelRati
 const leaf=$('leaf');const photons=[];const sugars=[];let lt=0;
 function leafPath(x,w,h){const cx=w*.46,cy=h*.5,L=Math.min(w,h)*.42;x.beginPath();x.moveTo(cx-L*.95,cy+L*.55);x.bezierCurveTo(cx-L*.6,cy-L*.9,cx+L*.5,cy-L*1.0,cx+L*.95,cy-L*.6);x.bezierCurveTo(cx+L*.7,cy+L*.2,cx-L*.1,cy+L*.85,cx-L*.95,cy+L*.55);x.closePath();return {cx,cy,L}}
 function drawLeaf(t){const [x,w,h]=fit(leaf);x.clearRect(0,0,w,h);
-  const g=x.createRadialGradient(w*.8,h*.08,10,w*.8,h*.08,w*.42);g.addColorStop(0,'rgba(244,198,78,.35)');g.addColorStop(1,'rgba(244,198,78,0)');x.fillStyle=g;x.fillRect(0,0,w,h);
-  const {cx,cy,L}=leafPath(x,w,h);const lg=x.createLinearGradient(cx-L,cy+L,cx+L,cy-L);lg.addColorStop(0,'#1f6b2e');lg.addColorStop(1,'#4fbf5e');x.fillStyle=lg;x.fill();
-  x.save();x.clip();
-  const grow=RM?1:Math.min(1,t/2500);x.strokeStyle='rgba(220,255,220,.55)';x.lineWidth=2.4;x.beginPath();const sx=cx-L*.95,sy=cy+L*.55,ex=cx+L*.95,ey=cy-L*.6;x.moveTo(sx,sy);x.quadraticCurveTo(cx,cy-L*.05,sx+(ex-sx)*grow,sy+(ey-sy)*grow-(L*.2)*Math.sin(Math.PI*grow));x.stroke();
-  x.lineWidth=1.3;for(let i=1;i<9;i++){const k=i/9;if(k>grow)break;const px=sx+(ex-sx)*k,py=sy+(ey-sy)*k-L*.2*Math.sin(Math.PI*k);x.beginPath();x.moveTo(px,py);x.quadraticCurveTo(px-L*.05,py-L*.25,px-L*.18+L*.1*k,py-L*.42);x.moveTo(px,py);x.quadraticCurveTo(px+L*.12,py+L*.1,px+L*.08,py+L*.36-L*.2*k);x.stroke()}
-  for(let i=0;i<70;i++){const a=i*2.399,r=Math.sqrt(i/70)*L*.85;const px=cx+Math.cos(a)*r,py=cy+Math.sin(a)*r*.6;const pulse=.5+.5*Math.sin(t/600+i);x.fillStyle=`rgba(255,90,78,${.15+.35*pulse})`;x.beginPath();x.arc(px,py,2.2+pulse*1.5,0,7);x.fill()}
-  x.restore();
-  if(!RM&&Math.random()<.35)photons.push({x:w*(.55+Math.random()*.4),y:-10,vx:-1.3-Math.random(),vy:2.6+Math.random()*1.2});
-  for(let i=photons.length-1;i>=0;i--){const p=photons[i];p.x+=p.vx;p.y+=p.vy;x.strokeStyle='rgba(244,198,78,.9)';x.lineWidth=2;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(p.x-p.vx*5,p.y-p.vy*5);x.stroke();
-    leafPath(x,w,h);if(x.isPointInPath(p.x*(leaf.width/w),p.y*(leaf.height/h))||p.y>h){if(p.y<=h&&Math.random()<.3)sugars.push({x:p.x,y:p.y,a:1});photons.splice(i,1)}}
-  for(let i=sugars.length-1;i>=0;i--){const s=sugars[i];s.a-=.02;s.y-=.4;x.fillStyle=`rgba(255,255,255,${s.a})`;x.font='600 11px Manrope';x.fillText(s.a>.5?'e⁻':'ATP',s.x,s.y);if(s.a<=0)sugars.splice(i,1)}
+const g=x.createRadialGradient(w*.8,h*.08,10,w*.8,h*.08,w*.42);g.addColorStop(0,'rgba(244,198,78,.35)');g.addColorStop(1,'rgba(244,198,78,0)');x.fillStyle=g;x.fillRect(0,0,w,h);
+const {cx,cy,L}=leafPath(x,w,h);const lg=x.createLinearGradient(cx-L,cy+L,cx+L,cy-L);lg.addColorStop(0,'#1f6b2e');lg.addColorStop(1,'#4fbf5e');x.fillStyle=lg;x.fill();
+x.save();x.clip();
+const grow=RM?1:Math.min(1,t/2500);x.strokeStyle='rgba(220,255,220,.55)';x.lineWidth=2.4;x.beginPath();const sx=cx-L*.95,sy=cy+L*.55,ex=cx+L*.95,ey=cy-L*.6;x.moveTo(sx,sy);x.quadraticCurveTo(cx,cy-L*.05,sx+(ex-sx)*grow,sy+(ey-sy)*grow-(L*.2)*Math.sin(Math.PI*grow));x.stroke();
+x.lineWidth=1.3;for(let i=1;i<9;i++){const k=i/9;if(k>grow)break;const px=sx+(ex-sx)*k,py=sy+(ey-sy)*k-L*.2*Math.sin(Math.PI*k);x.beginPath();x.moveTo(px,py);x.quadraticCurveTo(px-L*.05,py-L*.25,px-L*.18+L*.1*k,py-L*.42);x.moveTo(px,py);x.quadraticCurveTo(px+L*.12,py+L*.1,px+L*.08,py+L*.36-L*.2*k);x.stroke()}
+for(let i=0;i<70;i++){const a=i*2.399,r=Math.sqrt(i/70)*L*.85;const px=cx+Math.cos(a)*r,py=cy+Math.sin(a)*r*.6;const pulse=.5+.5*Math.sin(t/600+i);x.fillStyle=`rgba(255,90,78,${.15+.35*pulse})`;x.beginPath();x.arc(px,py,2.2+pulse*1.5,0,7);x.fill()}
+x.restore();
+if(!RM&&Math.random()<.35)photons.push({x:w*(.55+Math.random()*.4),y:-10,vx:-1.3-Math.random(),vy:2.6+Math.random()*1.2});
+for(let i=photons.length-1;i>=0;i--){const p=photons[i];p.x+=p.vx;p.y+=p.vy;x.strokeStyle='rgba(244,198,78,.9)';x.lineWidth=2;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(p.x-p.vx*5,p.y-p.vy*5);x.stroke();
+leafPath(x,w,h);if(x.isPointInPath(p.x*(leaf.width/w),p.y*(leaf.height/h))||p.y>h){if(p.y<=h&&Math.random()<.3)sugars.push({x:p.x,y:p.y,a:1});photons.splice(i,1)}}
+for(let i=sugars.length-1;i>=0;i--){const s=sugars[i];s.a-=.02;s.y-=.4;x.fillStyle=`rgba(255,255,255,${s.a})`;x.font='600 11px Manrope';x.fillText(s.a>.5?'e⁻':'ATP',s.x,s.y);if(s.a<=0)sugars.splice(i,1)}
 }
 /* ---------- sim 1: salt cell ---------- */
 const S1={na:[],ros:[],prot:[]};
 function s1State(){const nacl=+$('nacl').value,f=+$('trt').value,dose=+$('dose').value/100;const p=f*dose;const stress=Math.min(1,nacl/250)*(1-p);return {nacl,p,stress}}
 function s1(t){const c=$('c1');const [x,w,h]=fit(c);const {nacl,p,stress}=s1State();x.fillStyle='#08160f';x.fillRect(0,0,w,h);
-  const cx=w*.56,cy=h*.5,rw=w*.36,rh=h*.36;
-  x.fillStyle='#0f3a1f';x.strokeStyle='#4fbf5e';x.lineWidth=5;x.beginPath();x.roundRect(cx-rw,cy-rh,rw*2,rh*2,30);x.fill();x.stroke();
-  x.fillStyle='rgba(79,191,94,.18)';x.beginPath();x.ellipse(cx+rw*.15,cy,rw*.55,rh*.55,0,0,7);x.fill();x.fillStyle='#9fe6a8';x.font='600 13px Manrope';x.fillText('vacuole',cx+rw*.02,cy+4);
-  for(let i=0;i<6;i++){const a=i/6*6.28+t/4000;const px=cx-rw*.55+Math.cos(a)*rw*.25,py=cy+Math.sin(a)*rh*.55;const dim=1-stress*.7;x.fillStyle=`rgba(${60+120*stress|0},${170*dim|0},70,1)`;x.beginPath();x.ellipse(px,py,16,9,a,0,7);x.fill()}
-  x.fillStyle='#c5d8ca';x.font='600 13px Manrope';x.fillText('soil solution',12,22);x.fillText('chloroplasts',cx-rw*.85,cy+rh+22>h?h-8:cy+rh+22);
-  const rate=nacl/250*(RM?0:1);if(Math.random()<rate*.6)S1.na.push({x:Math.random()*w*.15,y:Math.random()*h,vx:1.5+Math.random(),vy:(Math.random()-.5),in:false});
-  if(S1.prot.length<p*60)S1.prot.push({x:cx+(Math.random()-.5)*rw*1.6,y:cy+(Math.random()-.5)*rh*1.6,a:Math.random()*6});
-  while(S1.prot.length>p*60)S1.prot.pop();
-  if(Math.random()<stress*.5&&!RM)S1.ros.push({x:cx-rw*.55+(Math.random()-.5)*rw*.6,y:cy+(Math.random()-.5)*rh*1.2,a:1});
-  for(let i=S1.na.length-1;i>=0;i--){const n=S1.na[i];n.x+=n.vx*(n.in?.4:1);n.y+=n.vy;if(!n.in&&n.x>cx-rw){if(Math.random()<.5+.5*(1-p)){n.in=true}else{n.vx=-n.vx}}if(n.in){if(n.x>cx+rw-10)n.vx=-Math.abs(n.vx);if(n.x<cx-rw+10)n.vx=Math.abs(n.vx);if(n.y<cy-rh+10||n.y>cy+rh-10)n.vy=-n.vy}
-    x.fillStyle='#ff9f43';x.beginPath();x.arc(n.x,n.y,4,0,7);x.fill();if(n.x<-10)S1.na.splice(i,1)}
-  if(S1.na.length>220)S1.na.splice(0,S1.na.length-220);
-  S1.prot.forEach(q=>{q.a+=.03;x.fillStyle='#57e389';x.beginPath();x.arc(q.x+Math.cos(q.a)*3,q.y+Math.sin(q.a)*3,3.2,0,7);x.fill()});
-  for(let i=S1.ros.length-1;i>=0;i--){const r=S1.ros[i];r.a-=.025;x.strokeStyle=`rgba(255,90,78,${r.a})`;x.lineWidth=2;x.beginPath();for(let k=0;k<4;k++){const a=k*1.57+r.a*4;x.moveTo(r.x,r.y);x.lineTo(r.x+Math.cos(a)*8,r.y+Math.sin(a)*8)}x.stroke();if(r.a<=0)S1.ros.splice(i,1)}
-  [['#ff9f43','Na⁺'],['#57e389','protectant'],['#ff5a4e','ROS']].forEach((l,i)=>{x.fillStyle=l[0];x.beginPath();x.arc(w-110,20+i*20,5,0,7);x.fill();x.fillStyle='#c5d8ca';x.fillText(l[1],w-98,25+i*20)});
-  $('r1a').textContent=(0.83-0.3*stress).toFixed(2);$('r1b').textContent=Math.round(100*(1-.62*stress))+'%';
+const cx=w*.56,cy=h*.5,rw=w*.36,rh=h*.36;
+x.fillStyle='#0f3a1f';x.strokeStyle='#4fbf5e';x.lineWidth=5;x.beginPath();x.roundRect(cx-rw,cy-rh,rw*2,rh*2,30);x.fill();x.stroke();
+x.fillStyle='rgba(79,191,94,.18)';x.beginPath();x.ellipse(cx+rw*.15,cy,rw*.55,rh*.55,0,0,7);x.fill();x.fillStyle='#9fe6a8';x.font='600 13px Manrope';x.fillText('vacuole',cx+rw*.02,cy+4);
+for(let i=0;i<6;i++){const a=i/6*6.28+t/4000;const px=cx-rw*.55+Math.cos(a)*rw*.25,py=cy+Math.sin(a)*rh*.55;const dim=1-stress*.7;x.fillStyle=`rgba(${60+120*stress|0},${170*dim|0},70,1)`;x.beginPath();x.ellipse(px,py,16,9,a,0,7);x.fill()}
+x.fillStyle='#c5d8ca';x.font='600 13px Manrope';x.fillText('soil solution',12,22);x.fillText('chloroplasts',cx-rw*.85,cy+rh+22>h?h-8:cy+rh+22);
+const rate=nacl/250*(RM?0:1);if(Math.random()<rate*.6)S1.na.push({x:Math.random()*w*.15,y:Math.random()*h,vx:1.5+Math.random(),vy:(Math.random()-.5),in:false});
+if(S1.prot.length<p*60)S1.prot.push({x:cx+(Math.random()-.5)*rw*1.6,y:cy+(Math.random()-.5)*rh*1.6,a:Math.random()*6});
+while(S1.prot.length>p*60)S1.prot.pop();
+if(Math.random()<stress*.5&&!RM)S1.ros.push({x:cx-rw*.55+(Math.random()-.5)*rw*.6,y:cy+(Math.random()-.5)*rh*1.2,a:1});
+for(let i=S1.na.length-1;i>=0;i--){const n=S1.na[i];n.x+=n.vx*(n.in?.4:1);n.y+=n.vy;if(!n.in&&n.x>cx-rw){if(Math.random()<.5+.5*(1-p)){n.in=true}else{n.vx=-n.vx}}if(n.in){if(n.x>cx+rw-10)n.vx=-Math.abs(n.vx);if(n.x<cx-rw+10)n.vx=Math.abs(n.vx);if(n.y<cy-rh+10||n.y>cy+rh-10)n.vy=-n.vy}
+x.fillStyle='#ff9f43';x.beginPath();x.arc(n.x,n.y,4,0,7);x.fill();if(n.x<-10)S1.na.splice(i,1)}
+if(S1.na.length>220)S1.na.splice(0,S1.na.length-220);
+S1.prot.forEach(q=>{q.a+=.03;x.fillStyle='#57e389';x.beginPath();x.arc(q.x+Math.cos(q.a)*3,q.y+Math.sin(q.a)*3,3.2,0,7);x.fill()});
+for(let i=S1.ros.length-1;i>=0;i--){const r=S1.ros[i];r.a-=.025;x.strokeStyle=`rgba(255,90,78,${r.a})`;x.lineWidth=2;x.beginPath();for(let k=0;k<4;k++){const a=k*1.57+r.a*4;x.moveTo(r.x,r.y);x.lineTo(r.x+Math.cos(a)*8,r.y+Math.sin(a)*8)}x.stroke();if(r.a<=0)S1.ros.splice(i,1)}
+[['#ff9f43','Na⁺'],['#57e389','protectant'],['#ff5a4e','ROS']].forEach((l,i)=>{x.fillStyle=l[0];x.beginPath();x.arc(w-110,20+i*20,5,0,7);x.fill();x.fillStyle='#c5d8ca';x.fillText(l[1],w-98,25+i*20)});
+$('r1a').textContent=(0.83-0.3*stress).toFixed(2);$('r1b').textContent=Math.round(100*(1-.62*stress))+'%';
 }
 /* ---------- sim 2: OJIP ---------- */
 function ojip(s){const F0=400+90*s,Fm=2250-1000*s,a1=.36+.3*s,a2=.28-.12*s,a3=1-a1-a2;return t=>F0+(Fm-F0)*(a1*(1-Math.exp(-t/.45))+a2*(1-Math.exp(-t/4))+a3*(1-Math.exp(-t/70)))}
 function jip(f){const F0=f(0.0001),Fm=f(1000),FJ=f(2),FK=f(.3);const phiPo=(Fm-F0)/Fm,VJ=(FJ-F0)/(Fm-F0),M0=4*(FK-F0)/(Fm-F0),psi=1-VJ;const PI=(phiPo*VJ/M0)*(phiPo/(1-phiPo))*(psi/(1-psi));return {phiPo,VJ,PI}}
 function s2(){const c=$('c2');const [x,w,h]=fit(c);const s=+$('ojs').value/100*(1-.7*$('ojt').value/100);x.fillStyle='#08160f';x.fillRect(0,0,w,h);
-  const L=54,R=w-18,T=20,B=h-44;const tx=t=>L+(Math.log10(t)+2)/5*(R-L),fy=F=>B-(F/2500)*(B-T);
-  x.strokeStyle='#244233';x.lineWidth=1;x.fillStyle='#9fb6a6';x.font='12px Manrope';
-  [0.01,0.1,1,10,100,1000].forEach(t=>{x.beginPath();x.moveTo(tx(t),T);x.lineTo(tx(t),B);x.stroke();x.fillText(t>=1?t+' ms':t+'',Math.min(tx(t)-12,R-48),B+16)});
-  [0,500,1000,1500,2000,2500].forEach(F=>{x.beginPath();x.moveTo(L,fy(F));x.lineTo(R,fy(F));x.stroke();x.fillText(F,8,fy(F)+4)});
-  x.fillText('Time (log scale)',R-100,h-8);x.save();x.translate(14,T+90);x.rotate(-Math.PI/2);x.restore();
-  const draw=(f,col,lw)=>{x.strokeStyle=col;x.lineWidth=lw;x.beginPath();for(let i=0;i<=300;i++){const t=10**(-2+i/60);const X=tx(t),Y=fy(f(t));i?x.lineTo(X,Y):x.moveTo(X,Y)}x.stroke()};
-  const fc=ojip(0),fs=ojip(s);draw(fc,'rgba(79,191,94,.45)',2);draw(fs,'#ff5a4e',3.5);
-  [['O',.01],['J',2],['I',30],['P',600]].forEach(([n,t])=>{x.fillStyle='#fff';x.beginPath();x.arc(tx(t),fy(fs(t)),5,0,7);x.fill();x.font='700 14px Manrope';x.fillText(n,tx(t)-4,fy(fs(t))-12)});
-  x.fillStyle='rgba(79,191,94,.8)';x.font='600 12px Manrope';x.fillText('healthy leaf',tx(200),fy(fc(300))-10);
-  const a=jip(fs),b=jip(fc);$('r2a').textContent=a.phiPo.toFixed(2);$('r2b').textContent=a.PI.toFixed(2);$('r2c').textContent=a.VJ.toFixed(2);$('r2d').textContent=Math.round(a.PI/b.PI*100)+'%';
-  $('ojsV').textContent=$('ojs').value+'%';$('ojtV').textContent=$('ojt').value+'%';
+const L=54,R=w-18,T=20,B=h-44;const tx=t=>L+(Math.log10(t)+2)/5*(R-L),fy=F=>B-(F/2500)*(B-T);
+x.strokeStyle='#244233';x.lineWidth=1;x.fillStyle='#9fb6a6';x.font='12px Manrope';
+[0.01,0.1,1,10,100,1000].forEach(t=>{x.beginPath();x.moveTo(tx(t),T);x.lineTo(tx(t),B);x.stroke();x.fillText(t>=1?t+' ms':t+'',Math.min(tx(t)-12,R-48),B+16)});
+[0,500,1000,1500,2000,2500].forEach(F=>{x.beginPath();x.moveTo(L,fy(F));x.lineTo(R,fy(F));x.stroke();x.fillText(F,8,fy(F)+4)});
+x.fillText('Time (log scale)',R-100,h-8);x.save();x.translate(14,T+90);x.rotate(-Math.PI/2);x.restore();
+const draw=(f,col,lw)=>{x.strokeStyle=col;x.lineWidth=lw;x.beginPath();for(let i=0;i<=300;i++){const t=10**(-2+i/60);const X=tx(t),Y=fy(f(t));i?x.lineTo(X,Y):x.moveTo(X,Y)}x.stroke()};
+const fc=ojip(0),fs=ojip(s);draw(fc,'rgba(79,191,94,.45)',2);draw(fs,'#ff5a4e',3.5);
+[['O',.01],['J',2],['I',30],['P',600]].forEach(([n,t])=>{x.fillStyle='#fff';x.beginPath();x.arc(tx(t),fy(fs(t)),5,0,7);x.fill();x.font='700 14px Manrope';x.fillText(n,tx(t)-4,fy(fs(t))-12)});
+x.fillStyle='rgba(79,191,94,.8)';x.font='600 12px Manrope';x.fillText('healthy leaf',tx(200),fy(fc(300))-10);
+const a=jip(fs),b=jip(fc);$('r2a').textContent=a.phiPo.toFixed(2);$('r2b').textContent=a.PI.toFixed(2);$('r2c').textContent=a.VJ.toFixed(2);$('r2d').textContent=Math.round(a.PI/b.PI*100)+'%';
+$('ojsV').textContent=$('ojs').value+'%';$('ojtV').textContent=$('ojt').value+'%';
 }
 /* ---------- sim 3: light response ---------- */
 function A(I,s){const Amax=28*(1-.65*s),phi=.055*(1-.3*s),th=.8,Rd=1.2+.6*s;const b=phi*I+Amax;return (b-Math.sqrt(b*b-4*th*phi*I*Amax))/(2*th)-Rd}
 function s3(){const c=$('c3');const [x,w,h]=fit(c);const dr=+$('ldr').value/100,pr=+$('lpr').value/100,I0=+$('lpar').value;const s=dr*(1-.55*pr);x.fillStyle='#08160f';x.fillRect(0,0,w,h);
-  const L=50,R=w-18,T=20,B=h-44;const X=I=>L+I/2000*(R-L),Y=a=>B-(a+3)/33*(B-T);
-  x.strokeStyle='#244233';x.fillStyle='#9fb6a6';x.font='12px Manrope';
-  [0,500,1000,1500,2000].forEach(I=>{x.beginPath();x.moveTo(X(I),T);x.lineTo(X(I),B);x.stroke();x.fillText(I,X(I)-12,B+16)});
-  [0,10,20,30].forEach(a=>{x.beginPath();x.moveTo(L,Y(a));x.lineTo(R,Y(a));x.stroke();x.fillText(a,18,Y(a)+4)});
-  x.fillText('Light, PAR (µmol m⁻² s⁻¹)',R-170,h-8);
-  const g=x.createLinearGradient(X(0),0,X(2000),0);g.addColorStop(0,'rgba(244,198,78,0)');g.addColorStop(1,'rgba(244,198,78,.12)');x.fillStyle=g;x.fillRect(L,T,R-L,B-T);
-  const curve=(ss,col,lw)=>{x.strokeStyle=col;x.lineWidth=lw;x.beginPath();for(let I=0;I<=2000;I+=20){I?x.lineTo(X(I),Y(A(I,ss))):x.moveTo(X(I),Y(A(I,ss)))}x.stroke()};
-  curve(0,'rgba(79,191,94,.5)',2);curve(dr,'rgba(255,90,78,.35)',2);curve(s,'#ff5a4e',3.5);
-  const a=A(I0,s);x.fillStyle='#f4c64e';x.beginPath();x.arc(X(I0),Y(a),7,0,7);x.fill();x.setLineDash([4,4]);x.strokeStyle='#f4c64e';x.beginPath();x.moveTo(X(I0),B);x.lineTo(X(I0),Y(a));x.stroke();x.setLineDash([]);
-  x.font='600 12px Manrope';x.fillStyle='rgba(79,191,94,.9)';x.fillText('well-watered',X(1500),Y(A(1500,0))-10);if(pr>0){x.fillStyle='rgba(255,140,130,.8)';x.fillText('stressed, untreated',X(1300),Y(A(1300,dr))+18)}
-  $('r3a').textContent=a.toFixed(1);$('r3b').textContent=A(2000,s).toFixed(1);
-  $('ldrV').textContent=$('ldr').value+'%';$('lprV').textContent=$('lpr').value+'%';$('lparV').textContent=I0+' µmol m⁻² s⁻¹';
+const L=50,R=w-18,T=20,B=h-44;const X=I=>L+I/2000*(R-L),Y=a=>B-(a+3)/33*(B-T);
+x.strokeStyle='#244233';x.fillStyle='#9fb6a6';x.font='12px Manrope';
+[0,500,1000,1500,2000].forEach(I=>{x.beginPath();x.moveTo(X(I),T);x.lineTo(X(I),B);x.stroke();x.fillText(I,X(I)-12,B+16)});
+[0,10,20,30].forEach(a=>{x.beginPath();x.moveTo(L,Y(a));x.lineTo(R,Y(a));x.stroke();x.fillText(a,18,Y(a)+4)});
+x.fillText('Light, PAR (µmol m⁻² s⁻¹)',R-170,h-8);
+const g=x.createLinearGradient(X(0),0,X(2000),0);g.addColorStop(0,'rgba(244,198,78,0)');g.addColorStop(1,'rgba(244,198,78,.12)');x.fillStyle=g;x.fillRect(L,T,R-L,B-T);
+const curve=(ss,col,lw)=>{x.strokeStyle=col;x.lineWidth=lw;x.beginPath();for(let I=0;I<=2000;I+=20){I?x.lineTo(X(I),Y(A(I,ss))):x.moveTo(X(I),Y(A(I,ss)))}x.stroke()};
+curve(0,'rgba(79,191,94,.5)',2);curve(dr,'rgba(255,90,78,.35)',2);curve(s,'#ff5a4e',3.5);
+const a=A(I0,s);x.fillStyle='#f4c64e';x.beginPath();x.arc(X(I0),Y(a),7,0,7);x.fill();x.setLineDash([4,4]);x.strokeStyle='#f4c64e';x.beginPath();x.moveTo(X(I0),B);x.lineTo(X(I0),Y(a));x.stroke();x.setLineDash([]);
+x.font='600 12px Manrope';x.fillStyle='rgba(79,191,94,.9)';x.fillText('well-watered',X(1500),Y(A(1500,0))-10);if(pr>0){x.fillStyle='rgba(255,140,130,.8)';x.fillText('stressed, untreated',X(1300),Y(A(1300,dr))+18)}
+$('r3a').textContent=a.toFixed(1);$('r3b').textContent=A(2000,s).toFixed(1);
+$('ldrV').textContent=$('ldr').value+'%';$('lprV').textContent=$('lpr').value+'%';$('lparV').textContent=I0+' µmol m⁻² s⁻¹';
 }
 /* ---------- sim 4: drone ---------- */
 const S4={cols:12,rows:7,nd:[],scan:-1,done:false};
 function newField(){S4.nd=[];const hx=Math.random()*12,hy=Math.random()*7;for(let r=0;r<7;r++)for(let c=0;c<12;c++){const d=Math.hypot(c-hx,(r-hy)*1.3);S4.nd.push(Math.max(.2,Math.min(.88,.8-.45*Math.exp(-d*d/10)+(Math.random()-.5)*.1)))}S4.scan=-1;S4.done=false;$('r4a').textContent='–';$('r4b').textContent='–'}
 function ndviCol(v){const k=(v-.2)/.68;const r=k<.5?220:Math.round(220-(k-.5)*2*190),g=k<.5?Math.round(60+k*2*150):Math.round(210-(k-.5)*2*40);return `rgb(${r},${g},${k<.5?50:60})`}
 function s4(){const c=$('c4');const [x,w,h]=fit(c);x.fillStyle='#3b2a1a';x.fillRect(0,0,w,h);const th=+$('dth').value;$('dthV').textContent=th.toFixed(2);
-  const pad=16,cw=(w-pad*2)/12,ch=(h-pad*2-24)/7;const sc=S4.scan;
-  S4.nd.forEach((v,i)=>{const r=i/12|0,cI=i%12,X=pad+cI*cw,Y=pad+r*ch;const seen=S4.done||(sc>=0&&(r<Math.floor(sc)||(r===Math.floor(sc)&&cI<=((sc%1)*12))));x.fillStyle=seen?ndviCol(v):`rgb(${70+v*60|0},${110+v*70|0},50)`;x.fillRect(X+2,Y+2,cw-4,ch-4);
-    if(!seen){x.strokeStyle='rgba(255,255,255,.08)';for(let k=6;k<cw-4;k+=7){x.beginPath();x.moveTo(X+k,Y+3);x.lineTo(X+k,Y+ch-3);x.stroke()}}
-    if(S4.done&&v<th){x.strokeStyle='#fff';x.lineWidth=2.5;x.strokeRect(X+3,Y+3,cw-6,ch-6)}});
-  if(sc>=0&&!S4.done){const r=Math.floor(sc),cI=(sc%1)*12;const dx=pad+cI*cw,dy=pad+r*ch+ch/2;x.fillStyle='rgba(255,255,255,.15)';x.beginPath();x.moveTo(dx,dy-30);x.lineTo(dx-30,dy+ch);x.lineTo(dx+30,dy+ch);x.fill();
-    x.fillStyle='#e8f1ea';x.beginPath();x.arc(dx,dy-30,7,0,7);x.fill();[[-1,-1],[1,-1],[-1,1],[1,1]].forEach(([a,b])=>{x.strokeStyle='#e8f1ea';x.lineWidth=2;x.beginPath();x.moveTo(dx,dy-30);x.lineTo(dx+a*14,dy-30+b*9);x.stroke();x.beginPath();x.arc(dx+a*14,dy-30+b*9,5,0,7);x.stroke()});
-    S4.scan+=RM?7:.045;if(S4.scan>=7){S4.done=true;S4.scan=-1}}
-  x.font='600 12px Manrope';x.fillStyle='#e8f1ea';x.fillText(S4.done?'NDVI map · white boxes = flagged plots':'RGB view · press "Fly the drone"',pad,h-10);
-  if(S4.done){const f=S4.nd.filter(v=>v<th).length;$('r4a').textContent=f+' / 84';$('r4b').textContent=(S4.nd.reduce((a,b)=>a+b,0)/84).toFixed(2)}
+const pad=16,cw=(w-pad*2)/12,ch=(h-pad*2-24)/7;const sc=S4.scan;
+S4.nd.forEach((v,i)=>{const r=i/12|0,cI=i%12,X=pad+cI*cw,Y=pad+r*ch;const seen=S4.done||(sc>=0&&(r<Math.floor(sc)||(r===Math.floor(sc)&&cI<=((sc%1)*12))));x.fillStyle=seen?ndviCol(v):`rgb(${70+v*60|0},${110+v*70|0},50)`;x.fillRect(X+2,Y+2,cw-4,ch-4);
+if(!seen){x.strokeStyle='rgba(255,255,255,.08)';for(let k=6;k<cw-4;k+=7){x.beginPath();x.moveTo(X+k,Y+3);x.lineTo(X+k,Y+ch-3);x.stroke()}}
+if(S4.done&&v<th){x.strokeStyle='#fff';x.lineWidth=2.5;x.strokeRect(X+3,Y+3,cw-6,ch-6)}});
+if(sc>=0&&!S4.done){const r=Math.floor(sc),cI=(sc%1)*12;const dx=pad+cI*cw,dy=pad+r*ch+ch/2;x.fillStyle='rgba(255,255,255,.15)';x.beginPath();x.moveTo(dx,dy-30);x.lineTo(dx-30,dy+ch);x.lineTo(dx+30,dy+ch);x.fill();
+x.fillStyle='#e8f1ea';x.beginPath();x.arc(dx,dy-30,7,0,7);x.fill();[[-1,-1],[1,-1],[-1,1],[1,1]].forEach(([a,b])=>{x.strokeStyle='#e8f1ea';x.lineWidth=2;x.beginPath();x.moveTo(dx,dy-30);x.lineTo(dx+a*14,dy-30+b*9);x.stroke();x.beginPath();x.arc(dx+a*14,dy-30+b*9,5,0,7);x.stroke()});
+S4.scan+=RM?7:.045;if(S4.scan>=7){S4.done=true;S4.scan=-1}}
+x.font='600 12px Manrope';x.fillStyle='#e8f1ea';x.fillText(S4.done?'NDVI map · white boxes = flagged plots':'RGB view · press "Fly the drone"',pad,h-10);
+if(S4.done){const f=S4.nd.filter(v=>v<th).length;$('r4a').textContent=f+' / 84';$('r4b').textContent=(S4.nd.reduce((a,b)=>a+b,0)/84).toFixed(2)}
 }
 newField();
 $('fly').onclick=()=>{S4.done=false;S4.scan=0};$('newf').onclick=newField;
