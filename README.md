@@ -29,5 +29,7 @@ All text is in `index.html`:
 
 - **Expertise cards**: the `exp` list in the script near the bottom of the file
 - **Services**: the `svc` list
-- **Publications**: the `top` and `recent` lists. Each entry holds a title, venue and year, DOI and citation count.
+- **Publications**: the `top` and `recent` lists.
+- **Grants and projects**: the `grants` and `rev` lists.
+- **Lab equipment**: the `eq` list; analyses offered are in the `assays` list. Each entry holds a title, venue and year, DOI and citation count.
 - **Headline figures**: the `data-count` values in the hero section. They are the Google Scholar figures from December 2026 (10,841 citations, h-index 52, i10-index 116). The yearly citation bars are in the `cy` list.
